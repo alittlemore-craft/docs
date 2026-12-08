@@ -1,0 +1,4 @@
+/.cache/
+/tools/docs/.astro/
+/tools/docs/dist/
+/tools/docs/node_modules/
