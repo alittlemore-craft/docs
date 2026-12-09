@@ -38,7 +38,7 @@ flowchart TB
   equip -->|"better weapons and armor"| char
   char -->|"handling talents unlock full tool speed"| equip
 
-  food -.->|"stamina for sprinting, swimming, hooks, vines"| travel
+  food -->|"nutrition affects stamina for travel"| travel
   magic -.->|"help with machines"| eng
   eng -.->|"supplies for magic"| magic
 ```
@@ -76,4 +76,4 @@ A garden can start the first engines before you find oil. The [fuel guide](../en
 
 ## Planned connections
 
-The dashed arrows describe the intended direction, not a release schedule. Stamina from gliding is meant to become a shared resource for sprinting, swimming, hanging on a grappling hook and climbing vines, with food affecting it. Magic and engineering are meant to support each other, so a player studying both learns each more comfortably. Drinks from the kitchen are meant to quench thirst. Bred plants and discoveries during exploration are also meant to help in other systems; their arrows will appear on this map once concrete connections are chosen.
+The dashed arrows describe the intended direction, not a release schedule. Magic and engineering are meant to support each other, so a player studying both learns each more comfortably. Drinks from the kitchen are meant to quench thirst. Bred plants and discoveries during exploration are also meant to help in other systems; their arrows will appear on this map once concrete connections are chosen.

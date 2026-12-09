@@ -31,4 +31,4 @@ Create is the foundation for engineering, and Aeronautics is the foundation for 
 
 The author considers how the idea would benefit players and how it fits the world and the chosen systems. Compatibility with the pack and ongoing maintenance also matter when considering new mods. The author decides which ideas to include and when.
 
-Follow the status and target release of an issue on the public project board. [View the project board](https://github.com/users/ALittleMoron/projects/3)
+Follow the status and target release of an issue on the public project board. [View the project board](https://github.com/orgs/alittlemore-craft/projects/2)
