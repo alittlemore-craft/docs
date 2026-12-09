@@ -1,15 +1,17 @@
 ---
 title: "A Little More: Endurance"
-description: Установка и первые шаги в Endurance 0.1.0.
+description: Установка и первые шаги в Endurance.
 status: available
 prev: false
 ---
 
 Добавляет новые способы подниматься, спускаться и преодолевать препятствия с общей системой выносливости.
 
+[Снимки и запись игры](gallery/)
+
 ## Установка
 
-Поместите JAR Endurance 0.1.0 в папку `mods` игрового профиля. Нужны **Minecraft Java Edition 1.21.1**, **NeoForge 21.1.248** и **Java 21**. Для сетевой игры установите один и тот же JAR на клиент и сервер.
+Скачайте [JAR Endurance](https://github.com/alittlemore-craft/endurance/releases/latest) и поместите его в папку `mods` игрового профиля. Нужны **Minecraft Java Edition 1.21.1**, **NeoForge 21.1.248** и **Java 21**. Для сетевой игры установите один и тот же JAR на клиент и сервер.
 
 Endurance работает самостоятельно. Отдельно доступны [интеграции](integrations/) с цепными конвейерами Create, движущимися блоками Sable и снаряжением Create Aeronautics.
 

@@ -1,6 +1,6 @@
 ---
 title: Stamina settings
-description: Turn stamina on or off and tune movement costs in Endurance 0.1.0.
+description: Turn stamina on or off and tune movement costs in Endurance.
 status: available
 ---
 

@@ -11,6 +11,9 @@ alittlemore.craft mods and modpacks.
 The localized [English](docs/en/projects.mdx) and [Russian](docs/ru/projects.mdx)
 catalogs link to each project's guide. Both languages are checked together.
 
+The [AI and authorship manifesto](docs/en/ai-manifesto.md) is shared across
+alittlemore.craft projects. [Русский](docs/ru/ai-manifesto.md)
+
 The Endurance guides and examples retain the project's
 [GPL-3.0-or-later license](tools/docs/public/licenses/GPL-3.0.txt).
 

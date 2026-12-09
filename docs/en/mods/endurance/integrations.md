@@ -4,7 +4,7 @@ description: Endurance integrations for modpacks, datapacks and NeoForge add-ons
 status: available
 ---
 
-Endurance 0.1.0 runs on Minecraft 1.21.1 with NeoForge 21.1.248 and Java 21. For multiplayer, install the same Endurance release on the client and server. For server settings such as the stamina costs of sprinting, swimming and climbing, see [Configuration](../configuration/).
+Endurance runs on Minecraft 1.21.1 with NeoForge 21.1.248 and Java 21. For multiplayer, install the same Endurance release on the client and server. For server settings such as the stamina costs of sprinting, swimming and climbing, see [Configuration](../configuration/).
 
 ## Compatible mods
 
@@ -31,7 +31,7 @@ Use recipes or loot tables to make Endurance gear available through your pack's 
 
 ### Steel grappling hooks
 
-Endurance 0.1.0 registers copper, iron, gold, diamond and netherite hooks. A datapack or a Java add-on using the public API cannot register another hook material. A steel hook with its own item ID, base range and repair rule requires a change to Endurance. Yori3o's Grappling Hooks has its own JSON format for adding materials in a mod JAR. [Yori3o's add-on guide](https://github.com/yori3o/Yori3osGrapplingHooks/wiki/1.-hooks.json)
+Endurance registers copper, iron, gold, diamond and netherite hooks. A datapack or a Java add-on using the public API cannot register another hook material. A steel hook with its own item ID, base range and repair rule requires a change to Endurance. Yori3o's Grappling Hooks has its own JSON format for adding materials in a mod JAR. [Yori3o's add-on guide](https://github.com/yori3o/Yori3osGrapplingHooks/wiki/1.-hooks.json)
 
 For a steel crafting path, add a recipe that accepts your steel ingot and returns `endurance:iron_grappling_hook`, or make `endurance:iron_hook_head` from steel and assemble it with the existing handle. Recipe result components can give the iron hook stack a custom name, more durability or an enchantment such as Long Reach. A resource pack can change the hook's appearance. The stack still uses the iron hook's item ID, repair rule and deployed head.
 

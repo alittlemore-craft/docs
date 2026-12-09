@@ -37,6 +37,7 @@ export default defineConfig({
       },
       sidebar: [
         { slug: "projects" },
+        { slug: "ai-manifesto" },
         {
           label: "Aeroscapes Reimagine",
           collapsed: true,
@@ -47,7 +48,6 @@ export default defineConfig({
               items: [
                 { slug: "" },
                 { slug: "vision" },
-                { slug: "ai-manifesto" },
                 { slug: "gallery" },
                 { slug: "suggestions" },
               ],
@@ -180,6 +180,7 @@ export default defineConfig({
             { slug: "mods/endurance/configuration" },
             { slug: "mods/endurance/integrations" },
             { slug: "mods/endurance/stamina-api" },
+            { slug: "mods/endurance/gallery" },
           ],
         },
       ],

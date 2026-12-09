@@ -1,15 +1,17 @@
 ---
 title: "A Little More: Endurance"
-description: How to install and play Endurance 0.1.0.
+description: How to install and play Endurance.
 status: available
 prev: false
 ---
 
 Adds new ways to climb, descend, and cross terrain, with a shared stamina system.
 
+[Screenshots and gameplay](gallery/)
+
 ## Installation
 
-Put the Endurance 0.1.0 JAR in your instance's `mods` folder. Use **Minecraft Java Edition 1.21.1**, **NeoForge 21.1.248**, and **Java 21**. For multiplayer, install the same Endurance JAR on the client and server.
+Download the [Endurance JAR](https://github.com/alittlemore-craft/endurance/releases/latest) and put it in your instance's `mods` folder. Use **Minecraft Java Edition 1.21.1**, **NeoForge 21.1.248**, and **Java 21**. For multiplayer, install the same Endurance JAR on the client and server.
 
 Endurance runs on its own. [Optional integrations](integrations/) cover Create chain conveyors, moving blocks in Sable, and Create Aeronautics equipment.
 

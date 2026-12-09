@@ -30,8 +30,92 @@ import desertTower from "./assets/screenshots/desert-tower.webp";
 import desertTowerThumb from "./assets/screenshots/desert-tower-thumb.webp";
 import paleCliffs from "./assets/screenshots/pale-cliffs.webp";
 import paleCliffsThumb from "./assets/screenshots/pale-cliffs-thumb.webp";
+import enduranceItems from "./assets/endurance/endurance-items.png";
+import enduranceItemsThumb from "./assets/endurance/thumbnails/endurance-items.webp";
+import glidingOverWater from "./assets/endurance/gliding-over-water.jpg";
+import glidingOverWaterThumb from "./assets/endurance/thumbnails/gliding-over-water.webp";
+import grapplingUnderAnIsland from "./assets/endurance/grappling-under-an-island.jpg";
+import grapplingUnderAnIslandThumb from "./assets/endurance/thumbnails/grappling-under-an-island.webp";
+import grapplingHookDemo from "./assets/endurance/grappling-hook-demo.gif";
+import grapplingHookDemoStill from "./assets/endurance/thumbnails/grappling-hook-demo.webp";
+import glidingBetweenIslands from "./assets/endurance/gliding-between-islands.jpg";
+import glidingBetweenIslandsThumb from "./assets/endurance/thumbnails/gliding-between-islands.webp";
+import glidingOverLava from "./assets/endurance/gliding-over-lava.jpg";
+import glidingOverLavaThumb from "./assets/endurance/thumbnails/gliding-over-lava.webp";
 
 export const screenshots = {
+  enduranceItems: {
+    image: enduranceItems,
+    thumbnail: enduranceItemsThumb,
+    en: {
+      alt: "Three paragliders, five grappling hooks, stamina mixtures and elixirs, and a hook handle on a display wall.",
+      caption: "Endurance gear and elixirs.",
+    },
+    ru: {
+      alt: "На стенде три параплана, пять крюков-кошек, смеси и эликсиры выносливости и рукоять крюка.",
+      caption: "Снаряжение и эликсиры Endurance.",
+    },
+  },
+  glidingOverWater: {
+    image: glidingOverWater,
+    thumbnail: glidingOverWaterThumb,
+    en: {
+      alt: "A player holding an open blue paraglider above the water next to a coral reef.",
+      caption: "Gliding along a coral reef.",
+    },
+    ru: {
+      alt: "Игрок с раскрытым синим парапланом над водой рядом с коралловым рифом.",
+      caption: "Полёт вдоль кораллового рифа.",
+    },
+  },
+  grapplingUnderAnIsland: {
+    image: grapplingUnderAnIsland,
+    thumbnail: grapplingUnderAnIslandThumb,
+    en: {
+      alt: "A player hanging from a chain anchored to the underside of a floating island.",
+      caption: "Hanging beneath a floating island.",
+    },
+    ru: {
+      alt: "Игрок висит на цепи, закреплённой снизу на парящем острове.",
+      caption: "На цепи под парящим островом.",
+    },
+  },
+  grapplingHookDemo: {
+    image: grapplingHookDemo,
+    thumbnail: grapplingHookDemoStill,
+    en: {
+      alt: "Gameplay clip showing a player grappling a cliff and swinging on a chain beneath a floating island.",
+      caption: "A swing beneath an island (GIF).",
+    },
+    ru: {
+      alt: "Запись игры: крюк цепляется за скалу, и игрок раскачивается на цепи под парящим островом.",
+      caption: "Раскачивание под островом (GIF).",
+    },
+  },
+  glidingBetweenIslands: {
+    image: glidingBetweenIslands,
+    thumbnail: glidingBetweenIslandsThumb,
+    en: {
+      alt: "A player holding a blue paraglider among floating islands, with pools of lava below.",
+      caption: "Gliding between islands.",
+    },
+    ru: {
+      alt: "Игрок с синим парапланом летит среди парящих островов, внизу видна лава.",
+      caption: "Полёт между островами.",
+    },
+  },
+  glidingOverLava: {
+    image: glidingOverLava,
+    thumbnail: glidingOverLavaThumb,
+    en: {
+      alt: "A player under an open paraglider beside a lava-covered island in golden light.",
+      caption: "Gliding past a lava-covered island.",
+    },
+    ru: {
+      alt: "Игрок с раскрытым парапланом рядом с островом, покрытым лавой, в золотистом свете.",
+      caption: "Полёт вдоль острова, покрытого лавой.",
+    },
+  },
   panorama: {
     image: panorama,
     thumbnail: panoramaThumb,

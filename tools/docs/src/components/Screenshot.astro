@@ -16,26 +16,40 @@ const sizes = {
     "(min-width: 72rem) 14rem, (min-width: 50rem) 23vw, (min-width: 40rem) 30vw, 90vw",
 }[layout];
 const screenshot = screenshots[id];
+const animated = screenshot.image.format === "gif";
 const locale = Astro.locals.starlightRoute.lang === "ru" ? "ru" : "en";
 const { alt, caption } = screenshot[locale];
+const linkText = animated
+  ? { en: "Open animation", ru: "Открыть анимацию" }
+  : { en: "View larger", ru: "Открыть крупнее" };
 ---
 
 <figure class:list={["screenshot", { "in-grid": layout !== "full" }]}>
   <a href={screenshot.image.src}>
-    <img
-      src={screenshot.thumbnail.src}
-      srcset={`${screenshot.thumbnail.src} 640w, ${screenshot.image.src} 1920w`}
-      sizes={sizes}
-      width={screenshot.image.width}
-      height={screenshot.image.height}
-      alt={alt}
-      loading={eager ? "eager" : "lazy"}
-      fetchpriority={eager ? "high" : undefined}
-      decoding="async"
-    />
-    <span class="sr-only">
-      {locale === "ru" ? "Открыть крупнее" : "View larger"}
-    </span>
+    <picture>
+      {animated && (
+        <source
+          media="(prefers-reduced-motion: no-preference)"
+          srcset={screenshot.image.src}
+        />
+      )}
+      <img
+        src={screenshot.thumbnail.src}
+        srcset={
+          animated
+            ? undefined
+            : `${screenshot.thumbnail.src} ${screenshot.thumbnail.width}w, ${screenshot.image.src} ${screenshot.image.width}w`
+        }
+        sizes={animated ? undefined : sizes}
+        width={screenshot.image.width}
+        height={screenshot.image.height}
+        alt={alt}
+        loading={eager ? "eager" : "lazy"}
+        fetchpriority={eager ? "high" : undefined}
+        decoding="async"
+      />
+    </picture>
+    <span class="sr-only">{linkText[locale]}</span>
   </a>
   <figcaption>{caption}</figcaption>
 </figure>
@@ -64,6 +78,7 @@ const { alt, caption } = screenshot[locale];
     display: block;
     width: 100%;
     height: auto;
+    margin: 0;
     border-radius: 0.65rem;
     border: 1px solid var(--sl-color-gray-5);
   }

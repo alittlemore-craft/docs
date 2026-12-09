@@ -4,7 +4,7 @@ description: Why I support AI in creative work and oppose excluding primarily AI
 status: available
 ---
 
-I consider artificial intelligence a legitimate tool for creative work and development. Its use alone proves nothing about the quality of a result, an author's good faith or the effort involved. I want Aeroscapes Reimagine to be judged by its design, how it plays and how responsibly it is developed.
+I consider artificial intelligence a legitimate tool for creative work and development. Its use alone proves nothing about the quality of a result, an author's good faith or the effort involved. I want alittlemore.craft mods and modpacks to be judged by their design, how they play and how responsibly I develop them.
 
 Modrinth's policy on generative AI prompted this manifesto. I consider excluding projects based on their predominant method of creation a Luddite approach: it denies an author access to the public catalogue regardless of the quality of the particular result. I also understand the concerns of people who do not want to search for a useful mod among countless hastily generated, untested projects.
 
@@ -60,10 +60,10 @@ Popularity, downloads and feedback help people choose, but do not guarantee safe
 
 People have a right to avoid AI and content made with it. I favour a system where they can express that preference through a setting. Dismissing other people's work and harassing authors adds nothing to that choice.
 
-## What this means for Aeroscapes Reimagine
+## What this means for alittlemore.craft
 
-I dropped the AI-first label to preserve the possibility of publishing on Modrinth. The current project description places direction and acceptance of changes with me; AI helps explore ideas, research modding and review code and pack integration. This is a practical distribution decision, and it does not mean I agree with the restriction. A label alone does not establish compliance: the actual contents and honest disclosure of AI use matter.
+I set the direction of my projects and decide which changes to accept. I use AI to explore ideas, research modding, test prototypes and review code, text and integrations. I check the results and correct mistakes. AI-assisted work has to meet my projects' quality standards. I credit other creators' contributions and respect their terms of use. See the [Aeroscapes Reimagine credits](../credits/) and [Endurance credits](https://github.com/alittlemore-craft/endurance#credits).
 
-I am responsible for the decisions I adopt, verifying the result and correcting mistakes. AI assistance gives the pack no exemption from quality expectations and does not diminish the work of the authors of its included mods, assets and source projects. Their contributions and terms are recorded in the [credits and sources](../credits/).
+I dropped the AI-first label from the Aeroscapes Reimagine description to keep the option of publishing on Modrinth. I still disagree with the restriction. I assess compliance by looking at the project's contents and how I disclose the use of AI.
 
 Both language versions of this manifesto were prepared with AI assistance from the position I set out.
