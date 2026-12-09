@@ -65,6 +65,8 @@ For tier II, brew a water bottle with a carrot. A brewing stand upgrades Energiz
 
 Find all the gear, components, and elixirs in the **A Little More: Endurance** Creative inventory tab.
 
-## License
+## Credits and license
+
+Tictim's [Paragliders](https://www.curseforge.com/minecraft/mc-mods/paragliders) inspired Endurance's stamina system and paragliders.
 
 Endurance and its guides use GPL-3.0-or-later. You can use and modify the mod privately. If you distribute the JAR, provide its corresponding source and follow the GPL terms. Other independent mods in the same pack keep their own licenses. [Full license text](../../../licenses/GPL-3.0.txt)

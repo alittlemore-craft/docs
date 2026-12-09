@@ -8,6 +8,8 @@ status: available
 
 [Otherworld D&D](https://www.curseforge.com/minecraft/modpacks/otherworld-dnd) вдохновляет планируемые системы персонажа, магии и боя. Его код и ресурсы в сборку не копировались.
 
+[Paragliders](https://www.curseforge.com/minecraft/mc-mods/paragliders) от Tictim послужил источником идей для выносливости и парапланов в [Endurance](../mods/endurance/), который отвечает за эти механики в сборке.
+
 Инженерную основу создают [Create](https://modrinth.com/mod/create) и [Create Aeronautics](https://modrinth.com/mod/create-aeronautics). Источником вдохновения для собственного генератора служит [Aero Islands](https://modrinth.com/project/tGVwBATM) автора Isabel. В собственном моде используются выбранные данные генерации Aero; для 0.1.0 сохраняется GPL-3.0-or-later, а происхождение и изменения данных указаны в уведомлениях. Terralith, Nature’s Spirit, Galosphere и включённые проекты структур дополняют мир. Кулинария, декор, интерфейс, звуки и оптимизация делают повседневную игру удобной рядом с этими крупными системами.
 
 [Состав сборки](../reference/mods/) ведёт к точным сторонним релизам и их авторам. У отдельных проектов сохраняются собственные условия использования; адаптация сборки-референса их не заменяет. Reimagine не связан с авторами референсов и не подразумевает их одобрения.

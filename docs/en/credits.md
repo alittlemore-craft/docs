@@ -8,6 +8,8 @@ status: available
 
 [Otherworld D&D](https://www.curseforge.com/minecraft/modpacks/otherworld-dnd) inspires the planned character, magic and combat experience. Its code and assets have not been copied into the pack.
 
+Tictim's [Paragliders](https://www.curseforge.com/minecraft/mc-mods/paragliders) inspired the stamina and glider mechanics in [Endurance](../mods/endurance/), which the pack uses for travel.
+
 The engineering foundation comes from [Create](https://modrinth.com/mod/create) and [Create Aeronautics](https://modrinth.com/mod/create-aeronautics). Isabel’s [Aero Islands](https://modrinth.com/project/tGVwBATM) inspired the owned island generator. The owned mod incorporates selected Aero worldgen data and retains GPL-3.0-or-later for 0.1.0, with their origin and modifications recorded in its notices. Terralith, Nature’s Spirit, Galosphere and the included structure projects complete the world. Food, decoration, interface, sound and performance contributions make everyday play more convenient alongside these larger systems.
 
 The [pack contents](../reference/mods/) page links to the exact third-party releases and their authors. Individual projects retain their own terms; adapting a reference pack does not replace those terms. Reimagine is independent of the reference projects and does not imply their authors’ endorsement.
