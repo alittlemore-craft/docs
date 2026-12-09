@@ -1,5 +1,5 @@
 ---
-import PackCover from "./PackCover.astro";
+import portal from "../assets/branding/portal.png";
 import "../styles/custom.css";
 
 interface Props {
@@ -15,12 +15,20 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
     <meta name="robots" content="noindex, nofollow" />
-    <title>Aeroscapes Reimagine</title>
+    <title>alittlemore.craft</title>
   </head>
   <body>
     <main>
-      <p class="eyebrow">Minecraft · Create · Aeronautics</p>
-      <h1>Aeroscapes Reimagine</h1>
+      {!missing && (
+        <img
+          class="organization-icon"
+          src={portal.src}
+          width={portal.width}
+          height={portal.height}
+          alt=""
+        />
+      )}
+      <h1>alittlemore.craft</h1>
       {missing ? (
         <>
           <p lang="ru">Страница не найдена. Перейдите к документации.</p>
@@ -28,22 +36,18 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
         </>
       ) : (
         <>
-          <p lang="ru">Документация сборки</p>
-          <p>Modpack documentation</p>
+          <p lang="ru">Документация модов и сборок</p>
+          <p>Mod and modpack documentation</p>
         </>
       )}
       <nav aria-label="Language / Язык">
-        <a href={`${base}/ru/`} lang="ru">
+        <a href={`${base}/ru/projects/`} lang="ru">
           Русский
         </a>
-        <a href={`${base}/en/`} lang="en">
+        <a href={`${base}/en/projects/`} lang="en">
           English
         </a>
       </nav>
-      <PackCover
-        locale="en"
-        sizes="(min-width: 70rem) 62rem, calc(100vw - 2 * clamp(1.5rem, 5vw, 4rem))"
-      />
     </main>
   </body>
 </html>
@@ -60,8 +64,13 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
     margin: 10vh auto 2rem;
     padding: 1.5rem clamp(1.5rem, 5vw, 4rem);
   }
+  .organization-icon {
+    display: block;
+    width: clamp(6.5rem, 13vw, 10rem);
+    height: auto;
+    border-radius: 0.8rem;
+  }
   h1 {
-    max-width: 13ch;
     font-size: clamp(2.8rem, 7vw, 5.6rem);
     line-height: 1.05;
     margin-block: 1rem 2rem;
@@ -70,12 +79,6 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
   p {
     color: var(--sl-color-gray-2);
     font-size: 1.15rem;
-  }
-  .eyebrow {
-    font-size: 0.78rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--sl-color-accent-high);
   }
   nav {
     display: flex;

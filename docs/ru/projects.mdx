@@ -1,0 +1,29 @@
+---
+title: Проекты
+description: Документация модов и сборок alittlemore.craft.
+status: available
+tableOfContents: false
+prev: false
+next: false
+---
+
+import { CardGrid, LinkCard } from "@astrojs/starlight/components";
+
+<CardGrid>
+  <div>
+    <h2>Моды</h2>
+    <LinkCard
+      title="A Little More: Endurance"
+      description="Крюки-кошки, парапланы и общая выносливость. Гайд для игрока, настройки и интеграции."
+      href="../mods/endurance/"
+    />
+  </div>
+  <div>
+    <h2>Сборки</h2>
+    <LinkCard
+      title="Aeroscapes Reimagine"
+      description="Выживание на парящих островах с механизмами Create и собственными дирижаблями. Установка, механики и история изменений."
+      href="../"
+    />
+  </div>
+</CardGrid>

@@ -1,12 +1,20 @@
-# ALittleMore Craft documentation
+# alittlemore.craft documentation
 
 [Documentation site](https://alittlemore-craft.github.io/docs/)
 
-The English and Russian documentation for Aeroscapes Reimagine is in
-[`docs/en/`](docs/en/) and [`docs/ru/`](docs/ru/). Both languages use the same
-Astro/Starlight site and are checked together.
+This Astro/Starlight site publishes the English and Russian guides for
+alittlemore.craft mods and modpacks.
 
-The first import comes from
+- **A Little More: Endurance.** [English](docs/en/mods/endurance/) · [Русский](docs/ru/mods/endurance/)
+- **Aeroscapes Reimagine.** [English](docs/en/) · [Русский](docs/ru/)
+
+The localized [English](docs/en/projects.mdx) and [Russian](docs/ru/projects.mdx)
+catalogs link to each project's guide. Both languages are checked together.
+
+The Endurance guides and examples retain the project's
+[GPL-3.0-or-later license](tools/docs/public/licenses/GPL-3.0.txt).
+
+The first Aeroscapes import comes from
 [Aeroscapes Reimagine 1.4.0](https://github.com/ALittleMoron/aeroscapes-reimagine/tree/8767f235f09f5259210ee8dfe8a054b24269593a/docs).
 The mod reference uses [the artifact metadata snapshot](metadata/artifacts.json)
 from that same commit. Refresh the snapshot from the matching pack revision

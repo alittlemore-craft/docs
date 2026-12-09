@@ -1,0 +1,29 @@
+---
+title: Projects
+description: Documentation for alittlemore.craft mods and modpacks.
+status: available
+tableOfContents: false
+prev: false
+next: false
+---
+
+import { CardGrid, LinkCard } from "@astrojs/starlight/components";
+
+<CardGrid>
+  <div>
+    <h2>Mods</h2>
+    <LinkCard
+      title="A Little More: Endurance"
+      description="Grappling hooks, paragliders, and shared stamina. Player guide, settings, and integrations."
+      href="../mods/endurance/"
+    />
+  </div>
+  <div>
+    <h2>Modpacks</h2>
+    <LinkCard
+      title="Aeroscapes Reimagine"
+      description="Survival on floating islands with Create machinery and player-built airships. Installation, gameplay, and release notes."
+      href="../"
+    />
+  </div>
+</CardGrid>

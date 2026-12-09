@@ -5,8 +5,7 @@ languages with Astro and Starlight. The content collection contains the public
 player documentation.
 
 Use Node 26.13.0 and npm 12.2.2, pinned in `.node-version` and `package.json`.
-Select that runtime in your environment before using the root Makefile; installing
-or updating system-wide tools is not part of the build.
+Select that runtime in your environment before running the commands below.
 
 From the repository root:
 
@@ -28,8 +27,19 @@ meaning: review both versions together. Use relative trailing-slash site routes
 for internal links. The default project prefix is `/docs/`.
 `DOCS_SITE` and `DOCS_BASE` set the deployment origin and prefix.
 
-Every gameplay direction is a collapsible sidebar group with an Overview entry,
-including directions that currently have only that page. The single
+The site root opens language selection, and the `projects/` page in each
+language is the project catalog. The site title links to the catalog in
+the current language. Add a project to both catalogs and to the sidebar
+in `astro.config.mjs`.
+
+Use `mods/<project>/` for new mod guides and `modpacks/<project>/` for new
+pack guides underneath each language. Put player instructions, configuration,
+and integration reference in the relevant project section. Aeroscapes
+Reimagine uses its published language-root routes, including the pack
+homepage, installation, and release notes.
+
+In Aeroscapes, every gameplay direction has a collapsible sidebar group
+with an Overview entry, including directions that have only that page. The single
 `experience/systems` page above them maps the connections between directions. World generation
 lives under `experience/world/`; the Releases group contains the release guide,
 changelog and installation. Compatibility, inventory and credits remain separate
@@ -46,7 +56,7 @@ solid arrows for working connections and dashed arrows (`-.->`) for planned ones
 The selected Night Sky and Gold palette uses slate-blue surfaces and warm gold
 accents, with a matching light variant. Both use Starlight's existing theme
 selectors, preserving the automatic mode and the reader's manual theme choice.
-The homepages use Starlight's existing text hero and link-card components with the
+The Aeroscapes homepages use Starlight's text hero and link cards with the
 selected Mysterious Islands title cover from `src/components/PackCover.astro`.
 The project README uses the same full-size cover.
 Its editable source, font provenance and manual rendering commands live in
