@@ -169,6 +169,42 @@ export default defineConfig({
           ],
         },
         {
+          label: "A Little More: Smoke Screens",
+          collapsed: true,
+          items: [
+            {
+              slug: "mods/smoke-screens",
+              label: "Player guide",
+              translations: { ru: "Руководство игрока" },
+            },
+            { slug: "mods/smoke-screens/integrations" },
+          ],
+        },
+        {
+          label: "A Little More: Sky Fauna",
+          collapsed: true,
+          items: [
+            {
+              slug: "mods/sky-fauna",
+              label: "Player guide",
+              translations: { ru: "Руководство игрока" },
+            },
+            { slug: "mods/sky-fauna/integrations" },
+          ],
+        },
+        {
+          label: "A Little More: Held Models",
+          collapsed: true,
+          items: [
+            {
+              slug: "mods/held-models",
+              label: "Player guide",
+              translations: { ru: "Руководство игрока" },
+            },
+            { slug: "mods/held-models/integrations" },
+          ],
+        },
+        {
           label: "A Little More: Endurance",
           collapsed: true,
           items: [

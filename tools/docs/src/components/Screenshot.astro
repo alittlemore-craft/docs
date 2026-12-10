@@ -5,9 +5,10 @@ interface Props {
   id: ScreenshotId;
   layout?: "full" | "gallery" | "strip";
   eager?: boolean;
+  showLink?: boolean;
 }
 
-const { id, layout = "full", eager = false } = Astro.props;
+const { id, layout = "full", eager = false, showLink = false } = Astro.props;
 const sizes = {
   full: "(min-width: 72rem) 46rem, (min-width: 50rem) calc(100vw - 22rem), calc(100vw - 3rem)",
   gallery:
@@ -49,7 +50,9 @@ const linkText = animated
         decoding="async"
       />
     </picture>
-    <span class="sr-only">{linkText[locale]}</span>
+    <span class={showLink ? "screenshot-link" : "sr-only"}>
+      {linkText[locale]}
+    </span>
   </a>
   <figcaption>{caption}</figcaption>
 </figure>
@@ -81,6 +84,13 @@ const linkText = animated
     margin: 0;
     border-radius: 0.65rem;
     border: 1px solid var(--sl-color-gray-5);
+  }
+
+  .screenshot-link {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.9rem;
+    text-decoration: underline;
   }
 
   .screenshot figcaption {

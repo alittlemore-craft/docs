@@ -42,8 +42,51 @@ import glidingBetweenIslands from "./assets/endurance/gliding-between-islands.jp
 import glidingBetweenIslandsThumb from "./assets/endurance/thumbnails/gliding-between-islands.webp";
 import glidingOverLava from "./assets/endurance/gliding-over-lava.jpg";
 import glidingOverLavaThumb from "./assets/endurance/thumbnails/gliding-over-lava.webp";
+import skyRayPair from "./assets/mods/sky-ray-pair.png";
+import skyRayPairThumb from "./assets/mods/sky-ray-pair-thumb.webp";
+import cloudJellyLantern from "./assets/mods/cloud-jelly-lantern.png";
+import cloudJellyLanternThumb from "./assets/mods/cloud-jelly-lantern-thumb.webp";
+import heldCompass from "./assets/mods/held-compass.png";
+import heldCompassThumb from "./assets/mods/held-compass-thumb.webp";
 
 export const screenshots = {
+  skyRayPair: {
+    image: skyRayPair,
+    thumbnail: skyRayPairThumb,
+    en: {
+      alt: "Sky ray and calf models from six angles and at three animation frames.",
+      caption: "Rendered sky ray and calf with their fins in motion.",
+    },
+    ru: {
+      alt: "Модели ската и детёныша с шести ракурсов и в трёх кадрах анимации.",
+      caption: "Рендер ската и детёныша с кадрами движения плавников.",
+    },
+  },
+  cloudJellyLantern: {
+    image: cloudJellyLantern,
+    thumbnail: cloudJellyLanternThumb,
+    en: {
+      alt: "A large lantern cloud jelly shown from several angles and in motion.",
+      caption: "Rendered large lantern cloud jelly.",
+    },
+    ru: {
+      alt: "Крупная облачная медуза-фонарь с нескольких ракурсов и в движении.",
+      caption: "Рендер крупной облачной медузы-фонаря.",
+    },
+  },
+  heldCompass: {
+    image: heldCompass,
+    thumbnail: heldCompassThumb,
+    en: {
+      alt: "The compass inventory icon, 3D model, and first- and third-person views in both hands.",
+      caption:
+        "Rendered compass, from the inventory icon to the model in each hand.",
+    },
+    ru: {
+      alt: "Иконка компаса, его объёмная модель и вид от первого и третьего лица в каждой руке.",
+      caption: "Рендер компаса в инвентаре и в каждой руке.",
+    },
+  },
   enduranceItems: {
     image: enduranceItems,
     thumbnail: enduranceItemsThumb,

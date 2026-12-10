@@ -62,7 +62,7 @@ On an island without sand, hold a knappable rock in each hand and right-click th
 
 Knap a stone bucket for irrigation. Leave both side columns and all three cells in the bottom row for the bucket. Scoop up a water source and place it beside your farmland. The bucket breaks when the water is placed.
 
-Heat, cold and wetness make suitable clothing, shelter and heat sources useful. Height alone does not make every island cold. Extreme exposure and prolonged dehydration can cause damage; replenish water and seek a suitable temperature before health becomes critical. Limb injuries and the mod's separate health overhaul are disabled.
+Open **Temperature** in **1. Your starting island** in the Field Guide and click the reward icon to claim a thermometer once. Right-click in the air for one local temperature reading. Use **Shift + right-click** to wear the thermometer on your belt and see your body temperature. Heat, cold and wetness make suitable clothing, shelter and heat sources useful. Height alone does not make every island cold. Extreme exposure and prolonged dehydration can cause damage. Replenish water and seek a suitable temperature before health becomes critical. Limb injuries and the mod's separate health overhaul are disabled.
 
 ### Seasons and household planning
 

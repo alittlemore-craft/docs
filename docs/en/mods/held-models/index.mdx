@@ -1,0 +1,23 @@
+---
+title: "A Little More: Held Models"
+description: Three-dimensional handheld items with their usual inventory icons.
+status: available
+---
+
+import Screenshot from "../../../../tools/docs/src/components/Screenshot.astro";
+
+Take a compass in either hand to see a model with thickness and a moving needle. Its inventory icon keeps the familiar flat sprite.
+
+## What changes in hand
+
+- Clocks, compasses, and recovery compasses retain their moving faces.
+- Goat horns and leads have volume when held.
+- Buckets show the liquid or supported creature they carry.
+
+<Screenshot id="heldCompass" showLink />
+
+## Play in Aeroscapes
+
+Open **Mods → Aeroscapes Reimagine → Config → Client presentation**. Use **3D held-item models** to switch between the pack’s added models and the original ones. Saving reloads client resources. Leave the Refined Tools and compatibility resource packs selected in their existing order.
+
+Held Models runs on the client and ships with Aeroscapes Reimagine 1.4.2. To use it separately, [build it from source](integrations/) and put the JAR in a Minecraft Java Edition 1.21.1 client with NeoForge 21.1.248.
