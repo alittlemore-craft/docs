@@ -54,6 +54,8 @@ Hold a paraglider in your main hand while falling. The canopy opens automaticall
 
 Woven and Reinforced Gliders turn more easily and descend more slowly. To gain height, fly over a lit campfire, open fire, or an [active geyser supplied by a compatible mod or pack](integrations/#datapack-tags-and-recipes).
 
+![Glider descent limits in still air at 20 ticks per second. Basic 2.0, Woven 1.0, and Reinforced 0.5 blocks per second.](../../../media/mods/endurance-glider-descent.svg)
+
 ## Stamina and elixirs
 
 Sprinting, swimming, climbing, gliding, and hanging on the hook draw from the same reserve. Rest on solid ground to recover. To play with stamina turned off, see [stamina settings](configuration/).

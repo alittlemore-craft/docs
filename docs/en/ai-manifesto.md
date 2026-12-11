@@ -62,8 +62,8 @@ People have a right to avoid AI and content made with it. I favour a system wher
 
 ## What this means for alittlemore.craft
 
-I set the direction of my projects and decide which changes to accept. I use AI to explore ideas, research modding, test prototypes and review code, text and integrations. I check the results and correct mistakes. AI-assisted work has to meet my projects' quality standards. I credit other creators' contributions and respect their terms of use. See the [Aeroscapes Reimagine credits](../credits/) and [Endurance credits](https://github.com/alittlemore-craft/endurance#credits).
+I have stopped using AI altogether in my work on alittlemore.craft. I now use it only outside the project.
 
-I dropped the AI-first label from the Aeroscapes Reimagine description to keep the option of publishing on Modrinth. I still disagree with the restriction. I assess compliance by looking at the project's contents and how I disclose the use of AI.
+I set the direction of my projects and decide which changes to accept. I check the results and correct mistakes. I credit other creators' contributions and respect their terms of use. See the [Aeroscapes Reimagine credits](../credits/) and [Endurance credits](https://github.com/alittlemore-craft/endurance#credits).
 
-Both language versions of this manifesto were prepared with AI assistance from the position I set out.
+I dropped the AI-first label from the Aeroscapes Reimagine description to keep the option of publishing on Modrinth. I still disagree with the restriction.
