@@ -38,6 +38,6 @@
     <circle cx="626" cy="177" r="20" fill="#a6b6b7" opacity=".52"/>
     <circle cx="662" cy="206" r="20" fill="#a6b6b7" opacity=".42"/>
     <text x="644" y="201" fill="#102126" font-size="14" font-weight="700" text-anchor="middle">Дым</text>
-    <text x="42" y="331" fill="#c7d4cf" font-size="15">Дым держится 5 секунд. Моб может идти туда, где видел игрока в последний раз.</text>
+    <text x="42" y="331" fill="#c7d4cf" font-size="15">Моб может идти туда, где видел игрока в последний раз.</text>
   </g>
 </svg>

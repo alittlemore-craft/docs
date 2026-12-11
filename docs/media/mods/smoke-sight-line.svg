@@ -38,6 +38,6 @@
     <circle cx="626" cy="177" r="20" fill="#a6b6b7" opacity=".52"/>
     <circle cx="662" cy="206" r="20" fill="#a6b6b7" opacity=".42"/>
     <text x="644" y="201" fill="#102126" font-size="14" font-weight="700" text-anchor="middle">Smoke</text>
-    <text x="42" y="331" fill="#c7d4cf" font-size="15">The cloud lasts 5 seconds. A mob can keep following its last known path.</text>
+    <text x="42" y="331" fill="#c7d4cf" font-size="15">A mob can keep moving toward the last place it saw the player.</text>
   </g>
 </svg>
