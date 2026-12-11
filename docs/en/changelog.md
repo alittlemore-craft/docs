@@ -18,7 +18,7 @@ status: available
 ### 1.4.3
 
 - Sky Fauna adds passive whales. A struck whale flees briefly. Fresh remains contain bones, meat and blubber, and can sag with Sable. Ancient fossils remain fixed.
-- Sky whales sing one of three phrases, cry out when struck, and give a fading call when they die. The sounds come from Frank Watlington’s Solo Whale recording.
+- Sky whales sing one of three phrases, cry out when struck, and give a fading call when they die.
 - One blubber block cuts into nine pieces. Use blubber in candles, torches, stew, fried pita and soap, or apply it to copper. Cloud jellies drop gel for a light, and adult rays drop fillets.
 - Raw and cooked ray fillets supply protein in Nutritional Balance.
 - Held Models extends Refined Tools 3.0. Configure held models by category or item while keeping the usual inventory icons.
