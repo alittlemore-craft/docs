@@ -29,4 +29,4 @@ FaunaEncounters.useEnvironment(new FaunaEncounters.Environment() {
 
 ## Сборка из исходников
 
-В каталоге проекта [Sky Fauna](https://github.com/alittlemore-craft/aeroscapes-reimagine/tree/main/mods/sky-fauna) запустите `./gradlew check jar` с JDK 21. JAR появится в `build/libs/`. См. [лицензию GPL](../../../../licenses/GPL-3.0.txt).
+В каталоге проекта [Sky Fauna](https://github.com/alittlemore-craft/sky-fauna) запустите `./gradlew check jar` с JDK 21. JAR появится в `build/libs/`. См. [лицензию GPL](../../../../licenses/GPL-3.0.txt).

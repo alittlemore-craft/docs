@@ -7,11 +7,11 @@ prev: false
 
 Adds new ways to climb, descend, and cross terrain, with a shared stamina system.
 
-[Screenshots and gameplay](gallery/)
+[Screenshots and gameplay](gallery/) · [Roadmap](roadmap/)
 
 ## Installation
 
-Download the [Endurance JAR](https://github.com/alittlemore-craft/endurance/releases/latest) and put it in your instance's `mods` folder. Use **Minecraft Java Edition 1.21.1**, **NeoForge 21.1.248**, and **Java 21**. For multiplayer, install the same Endurance JAR on the client and server.
+Download the [Endurance JAR](https://github.com/alittlemore-craft/endurance/releases/latest) and put it in your instance's `mods` folder. Use **Minecraft Java Edition 1.21.1**, **NeoForge 21.1.248**, and **Java 21**. For multiplayer, update the client and server together. Version 0.1.2 changes how they exchange hook data.
 
 Endurance runs on its own. [Optional integrations](integrations/) cover Create chain conveyors, moving blocks in Sable, and Create Aeronautics equipment.
 
@@ -43,6 +43,8 @@ Make a handle from a plank, a chain, and string. Copper, iron, gold, and diamond
 | Netherite |                         26 |        384 |
 
 Craft a netherite head from a netherite ingot and two flint. At a smithing table, use a **Netherite Upgrade** template, a handle, and the netherite head. A diamond hook can replace the handle in this recipe. Its enchantments carry over to the netherite hook.
+
+On a moving Sable ship, the hook head and each bend in the chain follow the blocks they touch, even on a turn. You can reel in or pay out chain as the ship moves. Your hand stays raised while the chain supports your weight.
 
 ## Paragliders
 

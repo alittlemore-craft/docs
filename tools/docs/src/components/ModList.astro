@@ -46,6 +46,18 @@ const artifact = z.union([
     })),
   commonArtifact
     .extend({
+      project_id: z
+        .string()
+        .regex(/^github:[A-Za-z0-9-]+\/[A-Za-z0-9][A-Za-z0-9_.-]*$/),
+      version_id: z.string().regex(/^[A-Za-z0-9][A-Za-z0-9_.+-]*$/),
+      source: z.object({ type: z.literal("github") }),
+    })
+    .transform((entry) => ({
+      ...entry,
+      url: `https://github.com/${entry.project_id.slice("github:".length)}/releases/tag/${entry.version_id}`,
+    })),
+  commonArtifact
+    .extend({
       project_id: z.string().regex(/^maven:[A-Za-z0-9_.-]+:[A-Za-z0-9_.-]+$/),
       version_id: z.string().min(1),
       source: z.object({

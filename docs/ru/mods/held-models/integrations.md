@@ -10,8 +10,8 @@ status: available
 
 ## Адаптеры для сборок
 
-За адаптеры Punchy, Create, Supplementaries и других модов отвечает вспомогательный мод Aeroscapes Reimagine. Сборка с дополнительными моделями может передавать ID и категории установленных предметов через `HeldModelsMod.registerPackItems`. Второй аргумент читает общий переключатель сборки. Через `ItemModelResources.useClientFilter` убирайте свои замены из списка ресурсов, когда `HeldModelsMod.isEnabled(itemId)` возвращает `false`. Настройка применяется при перезагрузке ресурсов клиента.
+Held Models напрямую поддерживает анимации бирки и огнива из Punchy. Вспомогательный мод Aeroscapes Reimagine добавляет адаптеры для Create, Supplementaries и других модов. Сборка с дополнительными моделями может передавать ID и категории установленных предметов через `HeldModelsMod.registerPackItems`. Второй аргумент читает общий переключатель сборки. Через `ItemModelResources.useClientFilter` убирайте свои замены из списка ресурсов, когда `HeldModelsMod.isEnabled(itemId)` возвращает `false`. Настройка применяется при перезагрузке ресурсов клиента.
 
 ## Сборка из исходников
 
-В каталоге проекта [Held Models](https://github.com/alittlemore-craft/aeroscapes-reimagine/tree/main/mods/held-models) запустите `./gradlew check jar` с JDK 21. Клиентский JAR появится в `build/libs/`. См. [лицензию GPL](../../../../licenses/GPL-3.0.txt).
+В каталоге проекта [Held Models](https://github.com/alittlemore-craft/held-models) запустите `./gradlew check jar` с JDK 21. Клиентский JAR появится в `build/libs/`. См. [лицензию GPL](../../../../licenses/GPL-3.0.txt).

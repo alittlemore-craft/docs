@@ -29,4 +29,4 @@ Replace `OPEN_SKY_BIOME` with the biome key or tag for your world.
 
 ## Build from source
 
-In the [Sky Fauna](https://github.com/alittlemore-craft/aeroscapes-reimagine/tree/main/mods/sky-fauna) project, use JDK 21 and run `./gradlew check jar`. The JAR appears in `build/libs/`. See the [GPL license](../../../../licenses/GPL-3.0.txt).
+In the [Sky Fauna](https://github.com/alittlemore-craft/sky-fauna) project, use JDK 21 and run `./gradlew check jar`. The JAR appears in `build/libs/`. See the [GPL license](../../../../licenses/GPL-3.0.txt).

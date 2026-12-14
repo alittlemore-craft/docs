@@ -1,6 +1,6 @@
 ---
 title: Интеграция и сборка
-description: Как использовать Smoke Screens из другого мода или подключить его к сборке.
+description: Как использовать Evasion из другого мода или подключить его к сборке.
 status: available
 ---
 
@@ -24,9 +24,9 @@ boolean screened = SmokeArrows.obscures(hostileMob, player);
 
 ## В Aeroscapes
 
-Мод сборки проверяет талант «Дымовая стрела» при отпускании тетивы и при броске дымовой бомбы. Smoke Screens добавляет рецепты и сохраняет прежний идентификатор `aeroscapes_reimagine:smoke_arrow`, чтобы стрелы из существующих миров продолжили работать.
+Мод сборки проверяет талант «Дымовая стрела» при выстреле из лука или арбалета и при броске дымовой бомбы. Evasion добавляет рецепты и сохраняет прежний идентификатор `aeroscapes_reimagine:smoke_arrow`, чтобы стрелы из существующих миров продолжили работать.
 
-При включённых Held Models и Refined Tools у дымовой стрелы и бомбы в руках объёмные модели. На тетиве у стрелы та же модель. Переключить любой из этих предметов на плоскую модель можно в категории **«Оружие и боеприпасы»** настроек Held Models. [Руководство Held Models](../../held-models/)
+При включённых Held Models и Refined Tools объёмная модель дымовой стрелы видна в руке и на тетиве. Бомба, рассеиватель, метательный нож и сигнальная ракета используют выбранную объёмную или плоскую модель в руке и в полёте. Настройка каждого предмета находится в категории **«Оружие и боеприпасы»**. [Руководство Held Models](../../held-models/)
 
 ## Пространственный звук
 
@@ -34,4 +34,4 @@ boolean screened = SmokeArrows.obscures(hostileMob, player);
 
 ## Сборка из исходников
 
-В каталоге проекта [Smoke Screens](https://github.com/alittlemore-craft/aeroscapes-reimagine/tree/v1.4.4/mods/smoke-screens) запустите `./gradlew check jar` с JDK 21. JAR появится в `build/libs/`. См. [лицензию GPL](../../../../licenses/GPL-3.0.txt).
+В каталоге проекта [Evasion](https://github.com/alittlemore-craft/evasion) запустите `./gradlew check jar` с JDK 21. JAR появится в `build/libs/`. См. [лицензию GPL](../../../../licenses/GPL-3.0.txt).

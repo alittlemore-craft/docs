@@ -169,7 +169,7 @@ export default defineConfig({
           ],
         },
         {
-          label: "A Little More: Smoke Screens",
+          label: "A Little More: Evasion",
           collapsed: true,
           items: [
             {
@@ -217,6 +217,7 @@ export default defineConfig({
             { slug: "mods/endurance/integrations" },
             { slug: "mods/endurance/stamina-api" },
             { slug: "mods/endurance/gallery" },
+            { slug: "mods/endurance/roadmap" },
           ],
         },
       ],
