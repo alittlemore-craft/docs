@@ -11,7 +11,7 @@ Adds new ways to climb, descend, and cross terrain, with a shared stamina system
 
 ## Installation
 
-Download the [Endurance JAR](https://github.com/alittlemore-craft/endurance/releases/latest) and put it in your instance's `mods` folder. Use **Minecraft Java Edition 1.21.1**, **NeoForge 21.1.248**, and **Java 21**. For multiplayer, update the client and server together. Version 0.1.2 changes how they exchange hook data.
+Download the [Endurance JAR](https://github.com/alittlemore-craft/endurance/releases/latest) and put it in your instance's `mods` folder. Use **Minecraft Java Edition 1.21.1**, **NeoForge 21.1.248**, and **Java 21**. Update the client and server together. The grips, steep descent and stamina warning below require Endurance 0.2.0, which changes how the client and server exchange movement data.
 
 Endurance runs on its own. [Optional integrations](integrations/) cover Create chain conveyors, moving blocks in Sable, and Create Aeronautics equipment.
 
@@ -46,6 +46,12 @@ Craft a netherite head from a netherite ingot and two flint. At a smithing table
 
 On a moving Sable ship, the hook head and each bend in the chain follow the blocks they touch, even on a turn. You can reel in or pay out chain as the ship moves. Your hand stays raised while the chain supports your weight.
 
+### Choose a grip
+
+Combine a standard handle with leather to make a **Soft Hook Handle**. It cuts stamina use while hanging by 20%. For a steadier position while mining, combine a standard handle with an iron ingot. This **Stabilizing Hook Handle** damps your swing when you release the movement keys.
+
+Use the handle when assembling a hook or refit one at a smithing table. Leave the template slot empty, put the hook in the middle and a different handle on the right. You lose the old handle. The hook keeps its name, enchantments and remaining durability. Check its tooltip to see which grip is fitted.
+
 ## Paragliders
 
 Hold a paraglider in your main hand while falling. The canopy opens automatically. Right-click to fold it or open it again while falling. Opening it recalls a loose hook. A hook that supports your weight keeps the canopy folded.
@@ -58,9 +64,13 @@ Woven and Reinforced Gliders turn more easily and descend more slowly. To gain h
 
 ![Glider descent limits in still air at 20 ticks per second. Basic 2.0, Woven 1.0, and Reinforced 0.5 blocks per second.](../../../media/mods/endurance-glider-descent.svg)
 
+To land through an updraft, hold **Left Ctrl** during normal flight. All three gliders descend at four blocks per second with the canopy open. Release the key to resume normal flight. Change **Pay Out Chain / Descend** in Controls to remap both actions.
+
 ## Stamina and elixirs
 
 Sprinting, swimming, climbing, gliding, and hanging on the hook draw from the same reserve. Rest on solid ground to recover. To play with stamina turned off, see [stamina settings](configuration/).
+
+A short chime warns you once when you have about three seconds of stamina left while hanging or gliding. The estimate includes your extra reserve and uses your current rate of stamina loss.
 
 - **Energizing Elixir** restores spent stamina. Mix a water bottle with a carrot in a crafting grid, then heat the mixture over a campfire, in a furnace, or in a smoker.
 - **Enduring Elixir** gives you an extra reserve. Use a golden carrot and the same cooking process.

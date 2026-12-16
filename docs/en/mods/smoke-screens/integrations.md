@@ -26,7 +26,7 @@ boolean screened = SmokeArrows.obscures(hostileMob, player);
 
 The pack companion checks the Smoke Arrow talent when firing a bow or crossbow and when you throw a smoke bomb. Evasion supplies the recipes and keeps the original `aeroscapes_reimagine:smoke_arrow` ID so arrows carry over in existing worlds.
 
-With Held Models and Refined Tools enabled, the smoke arrow uses its 3D hand model on the bowstring. The smoke bomb, disperser, throwing knife and signal rocket use the same 3D or flat setting in hand and in flight. Change the setting for each item under **Weapons and ammunition**. [Held Models guide](../../held-models/)
+With [Held Models](../../held-models/) `0.1.0.alpha.6` installed, you can see the 3D smoke arrow in hand and on the bowstring without Refined Tools. The smoke bomb, disperser, throwing knife and signal rocket use the same 3D or flat setting in hand and in flight. Change the setting for each item under **Weapons and ammunition**.
 
 ## Positional audio
 
