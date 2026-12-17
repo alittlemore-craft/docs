@@ -11,7 +11,7 @@ Adds new ways to climb, descend, and cross terrain, with a shared stamina system
 
 ## Installation
 
-Download the [Endurance JAR](https://github.com/alittlemore-craft/endurance/releases/latest) and put it in your instance's `mods` folder. Use **Minecraft Java Edition 1.21.1**, **NeoForge 21.1.248**, and **Java 21**. Update the client and server together. The grips, steep descent and stamina warning below require Endurance 0.2.0, which changes how the client and server exchange movement data.
+Download the [Endurance JAR](https://github.com/alittlemore-craft/endurance/releases/latest) and put it in your instance's `mods` folder. Use **Minecraft Java Edition 1.21.1**, **NeoForge 21.1.248**, and **Java 21**. Update the client and server together. Vitality Elixirs and banner patterns on gliders require Endurance 0.3.0.
 
 Endurance runs on its own. [Optional integrations](integrations/) cover Create chain conveyors, moving blocks in Sable, and Create Aeronautics equipment.
 
@@ -60,6 +60,8 @@ Hold a paraglider in your main hand while falling. The canopy opens automaticall
 - **Woven Glider.** At a smithing table, combine a Sewn Glider Canopy, a Basic Glider, and a stick.
 - **Reinforced Glider.** Combine a Reinforced Glider Canopy, a Woven Glider, and an iron ingot at a smithing table.
 
+Craft a glider with a banner to copy its background and pattern to both wings. The banner is consumed. A plain banner removes the old pattern. Dyes change the fabric color while keeping the pattern. Both smithing upgrades keep the design. Wash the glider in a water cauldron to remove the color and pattern for one water level.
+
 Woven and Reinforced Gliders turn more easily and descend more slowly. To gain height, fly over a lit campfire, open fire, or an [active geyser supplied by a compatible mod or pack](integrations/#datapack-tags-and-recipes).
 
 ![Glider descent limits in still air at 20 ticks per second. Basic 2.0, Woven 1.0, and Reinforced 0.5 blocks per second.](../../../media/mods/endurance-glider-descent.svg)
@@ -76,6 +78,13 @@ A short chime warns you once when you have about three seconds of stamina left w
 - **Enduring Elixir** gives you an extra reserve. Use a golden carrot and the same cooking process.
 
 For tier II, brew a water bottle with a carrot. A brewing stand upgrades Energizing II or Enduring II to tier III with glowstone dust. Adding a golden carrot to Energizing II or III gives you the matching Enduring tier.
+
+In standalone Endurance, **Vitality Elixir I** and **II** each add 250 permanent stamina, raising the base reserve from 1,000 to 1,500. Drink them in order. A duplicate or out-of-order dose stays in the bottle. Neither grants a temporary reserve. One ingredient brews up to three bottles.
+
+- **I.** Brew Enduring Elixir II with Heartroot from a mineshaft or jungle temple.
+- **II.** Brew Enduring Elixir III with Emberheart from a bastion remnant. Emberheart is also a rare find at ruined Overworld portals.
+
+In Aeroscapes Reimagine, Creative mode and EMI show both elixirs and their ingredients as “Unavailable in Survival.” The pack disables brewing these elixirs and finding their ingredients in chests. You can still drink a bottle you already have.
 
 Find all the gear, components, and elixirs in the **A Little More: Endurance** Creative inventory tab.
 

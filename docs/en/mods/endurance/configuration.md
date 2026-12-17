@@ -16,6 +16,13 @@ staminaEnabled = false
 
 When stamina is off, the bar disappears, movement has no stamina cost or exhaustion penalties, and the saved reserve is preserved. Grappling hooks and paragliders remain usable. Set **Stamina** back to **On**, or change the server setting to `true`, to resume using stamina.
 
+## Suspend permanent upgrades
+
+Edit `config/endurance-common.toml` on the server or in the singleplayer profile. Standalone Endurance enables both settings by default. Restart the server or reopen the world after a change.
+
+- `permanentProgressionEnabled = false` suspends permanent bonuses, Vitality Elixir brewing and ingredient loot. Earned levels stay saved. Set it back to `true` to restore the bonuses.
+- `permanentProgressionAcquisitionEnabled = false` disables only brewing and ingredient loot. Aeroscapes Reimagine enables the first setting and disables the second. Existing bottles still grant permanent bonuses.
+
 ## Tune sprinting, swimming, and climbing
 
 Edit `config/endurance-server.toml` in the instance or server. The active world's `serverconfig/endurance-server.toml`, if present, overrides it. Use the `[movement]` section. [NeoForge server configuration](https://docs.neoforged.net/docs/1.21.1/misc/config/#configuration-types)

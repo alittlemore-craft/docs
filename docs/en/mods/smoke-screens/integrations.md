@@ -8,12 +8,13 @@ status: available
 
 Use `io.github.alittlemorecraft.smoke_screens.SmokeArrows`.
 
-| Method                       | Use                                                                                         |
-| ---------------------------- | ------------------------------------------------------------------------------------------- |
-| `arrowItem()`                | Get the registered smoke arrow after item registration.                                     |
-| `isSmoke(stack)`             | Recognize new and legacy smoke ammunition.                                                  |
-| `createCloud(level, center)` | Create a default cloud on the server thread. The mod sends its state to nearby clients.     |
-| `obscures(mob, target)`      | Check whether smoke blocks a hostile mob’s sight line to a player on the same server level. |
+| Method                            | Use                                                                                                                                                                    |
+| --------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `arrowItem()`                     | Get the registered smoke arrow after item registration.                                                                                                                |
+| `isSmoke(stack)`                  | Recognize new and legacy smoke ammunition.                                                                                                                             |
+| `createCloud(level, center)`      | Create a default cloud on the server thread. The mod sends its state to nearby clients.                                                                                |
+| `createSmallCloud(level, center)` | On the server thread, create a cloud with a 2.5-block radius for 80 ticks or renew the nearest small cloud in range. A repeat request within 20 ticks returns `false`. |
+| `obscures(mob, target)`           | Check whether smoke blocks a hostile mob’s sight line to a player on the same server level.                                                                            |
 
 ```java
 import io.github.alittlemorecraft.smoke_screens.SmokeArrows;

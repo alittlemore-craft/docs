@@ -33,6 +33,10 @@ Clouds that are still present gradually thicken again when the effect wears off.
 - A **Slipstep Phial** rarely appears in chests in strongholds, ancient cities and trial chambers. Use it on the ground to dash up to ten blocks forward, or crouch to dash backward. The dash follows one-block steps and stops at taller changes or obstructions. Each successful use leaves tactical smoke at the starting point, takes one of 24 uses and starts a five-second cooldown. The phial accepts Mending and Unbreaking.
 - Throw a **Throwing Knife** at short range for three hearts of base damage. Each throw spends one knife. Craft two from an iron ingot and a stick.
 
+## Handheld smoke colors
+
+Combine a finished **Smoke Bomb** with one or more dyes in a crafting grid. New dyes mix with the previous color. The cloud keeps its density and duration. A water cauldron restores the neutral color of one item for one water level. An undyed item uses no water. The signal plume still rises above the ground cloud.
+
 ## Signal or supply smoke
 
 Launch a **Smoke Signal Rocket** from a block or dispenser. Craft it from paper, gunpowder and charcoal. Add dye in a crafting grid to change the signal color. The colored cloud marks the area and leaves names, indicators and mob sight visible.
@@ -44,6 +48,8 @@ Fill the chamber from a bottle of Smoke Medium or connect a pressurized pipe to 
 Hold right-click on the square on top to adjust where the trail begins and how wide it spreads. **Distance** ranges from 1 to 5 blocks. **Radius** ranges from 1 to 2.5 blocks on the basic generator and up to 4.5 on the advanced one.
 
 With Create Big Cannons 5.11.7, craft a Smoke Shell with two smoke charges. Load the cannon and set the fuze as usual. Wind charges and dispersers can thin the cloud.
+
+With Create Big Cannons installed, Evasion adds the **Small Smoke Round** for autocannons. In the crafting grid, place a Smoke Charge above an iron sheet to make four rounds. First contact with a block or entity creates a neutral cloud with a radius of 2.5 blocks for four seconds. It deals no damage and leaves blocks intact. Repeated contact in the same area can refresh the effect once per second without increasing its density.
 
 ## Play in Aeroscapes
 

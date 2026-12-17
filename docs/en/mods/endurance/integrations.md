@@ -31,7 +31,7 @@ Use recipes or loot tables to make Endurance gear available through your pack's 
 
 ### Steel grappling hooks
 
-Endurance registers copper, iron, gold, diamond and netherite hooks. To give steel its own item ID, chain length and repair material, use a [Java add-on](#custom-hooks-and-gliders) with Endurance 0.2.0.
+Endurance registers copper, iron, gold, diamond and netherite hooks. To give steel its own item ID, chain length and repair material, use a [Java add-on](#custom-hooks-and-gliders) with Endurance 0.3.0.
 
 For a steel crafting path, add a recipe that accepts your steel ingot and returns `endurance:iron_grappling_hook`, or make `endurance:iron_hook_head` from steel and assemble it with the existing handle. Recipe result components can give the iron hook stack a custom name, more durability or an enchantment such as Long Reach. A resource pack can change the hook's appearance. The stack still uses the iron hook's item ID, repair rule and deployed head.
 
@@ -58,7 +58,7 @@ Compile against the Endurance release JAR and declare an `endurance` dependency 
 
 ### Custom hooks and gliders
 
-In Endurance 0.2.0, register your items on both the client and server through your add-on's item register. In the Endurance source checkout, run `./gradlew testhookJar testwingJar` to build two examples in `build/test-addons/`.
+In Endurance 0.3.0, register your items on both the client and server through your add-on's item register. In the Endurance source checkout, run `./gradlew testhookJar testwingJar` to build two examples in `build/test-addons/`.
 
 - `testhook` registers a `HookItem` with its own thrown head, reach, enchantability and repair material. Override `canAttach` to reject surfaces without spending durability. Add the hook to `#endurance:hooks` for enchantments. See `src/test/addons/testhook` for its recipe and models.
 - `testwing` registers a `GliderItem` with a separate open canopy model. Center the bar at (8, 5, 8). For normal flight, `verticalSpeed(updraft)` returns blocks per tick, with positive values for lift. Use the same calculation on both sides. Endurance handles steep descent, emergency openings and stamina.

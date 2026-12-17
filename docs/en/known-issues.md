@@ -8,7 +8,9 @@ status: available
 
 Singleplayer is the main game mode. Multiplayer and a separate server distribution are deferred.
 
-New worlds use the **Island** world type. It applies the pack’s island generation to the Overworld and uses BetterX for the Nether and the End.
+New worlds default to **Island**. For quick builds and tests, you can also choose vanilla **Superflat**.
+
+The Island preset applies the pack’s island generation to the Overworld and uses BetterX for the Nether and the End.
 
 ## Saved worlds
 

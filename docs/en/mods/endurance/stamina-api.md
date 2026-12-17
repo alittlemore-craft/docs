@@ -4,7 +4,7 @@ description: Read, spend and adjust Endurance stamina in NeoForge add-ons.
 status: available
 ---
 
-These APIs are available in Endurance 0.1.0. Use `StaminaApi`, `StaminaActivityEvent` and `StaminaReserve` from the `io.github.alittlemorecraft.endurance.movement` package on the logical server. For dependency setup and other extension points, see [Integrations](../integrations/).
+In Endurance 0.3.0, use `StaminaApi`, `StaminaActivityEvent`, `StaminaChangedEvent` and `StaminaReserve` from the `io.github.alittlemorecraft.endurance.movement` package on the logical server. For dependency setup and other extension points, see [Integrations](../integrations/).
 
 ## Read and spend stamina
 
@@ -13,6 +13,12 @@ These APIs are available in Endurance 0.1.0. Use `StaminaApi`, `StaminaActivityE
 `StaminaApi.trySpend(ServerPlayer player, double baseCost, int recoveryDelay)` returns whether the player can perform the action. Pass a finite positive cost and a nonnegative recovery delay in ticks. Invalid arguments throw `IllegalArgumentException`. The method applies the player's modifiers and spends regular stamina first. A positive payment requires enough stamina and recovery from exhaustion. Creative players pay zero. Dead players and spectators receive `false`. Check the result before starting the action.
 
 With [stamina disabled](../configuration/), `read` still exposes the saved amounts and reports `depleted() == false`. A valid `trySpend` is free for eligible players, and Endurance skips `StaminaActivityEvent` until stamina is enabled again.
+
+## Restore stamina and grant a temporary reserve
+
+`StaminaApi.restore(player, amount)` restores regular stamina up to the current capacity. `StaminaApi.grantTemporary(player, amount)` keeps the greater of the remaining and offered temporary reserves. Both return the actual increase, which is zero for dead players, spectators or when stamina is disabled. Pass a finite positive amount or the method throws `IllegalArgumentException`.
+
+Subscribe to `StaminaChangedEvent` on the NeoForge game event bus. After a change, use `player()`, `previous()` and `current()` to identify the player and compare snapshots. Changes to the same player inside the listener do not trigger nested events. Endurance picks up external attribute changes on the next reserve update.
 
 ## Charge for sustained activities
 

@@ -8,12 +8,6 @@ Today you can reach an island with a grappling hook and glide back down. Future 
 
 These are planned Endurance versions. Select a version number to see its tasks and how many are complete. Check [published releases](https://github.com/alittlemore-craft/endurance/releases) for what you can install today.
 
-## Hooks, flight and stamina
-
-**[0.2.0](https://github.com/alittlemore-craft/endurance/milestone/2) · Equipment and landing.** A soft grip will let you hang longer. A stabilizing grip will dampen your swing when you release the movement keys. A steeper descent will help you land your paraglider precisely. While hanging or gliding, you'll hear a warning based on how soon your stamina will run out at the current rate. Add-on authors will be able to create their own hooks and gliders.
-
-**[0.3.0](https://github.com/alittlemore-craft/endurance/milestone/3) · Permanent stamina.** Two different rare finds will turn Enduring Elixirs II and III into successive upgrades. Each will add 250 stamina, raising base capacity from 1,000 to 1,250 and then 1,500. Add-ons will be able to restore stamina, grant temporary reserves and track changes.
-
 ## Ledges and climbing
 
 **[0.4.0](https://github.com/alittlemore-craft/endurance/milestone/4) · Ledge grabs.** You'll be able to catch a ledge, move around a corner and pull yourself up. A teammate above you can lend a hand. With Sable installed, you'll also be able to climb aboard a moving ship.
