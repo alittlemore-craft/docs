@@ -42,36 +42,122 @@ import glidingBetweenIslands from "./assets/endurance/gliding-between-islands.jp
 import glidingBetweenIslandsThumb from "./assets/endurance/thumbnails/gliding-between-islands.webp";
 import glidingOverLava from "./assets/endurance/gliding-over-lava.jpg";
 import glidingOverLavaThumb from "./assets/endurance/thumbnails/gliding-over-lava.webp";
-import skyRayPair from "./assets/mods/sky-ray-pair.png";
-import skyRayPairThumb from "./assets/mods/sky-ray-pair-thumb.webp";
-import cloudJellyLantern from "./assets/mods/cloud-jelly-lantern.png";
-import cloudJellyLanternThumb from "./assets/mods/cloud-jelly-lantern-thumb.webp";
+import { skyFaunaScreenshots } from "./sky-fauna-screenshots.ts";
+import smokeBombs from "./assets/evasion/bombs.png";
+import smokeBombsThumb from "./assets/evasion/thumbnails/bombs.webp";
+import smokeSignal from "./assets/evasion/signal.png";
+import smokeSignalThumb from "./assets/evasion/thumbnails/signal.webp";
+import smokeAirship from "./assets/evasion/airship.png";
+import smokeAirshipThumb from "./assets/evasion/thumbnails/airship.webp";
+import smokeFromAbove from "./assets/evasion/from-above.png";
+import smokeFromAboveThumb from "./assets/evasion/thumbnails/from-above.webp";
+import smokeInside from "./assets/evasion/inside.png";
+import smokeInsideThumb from "./assets/evasion/thumbnails/inside.webp";
+import smokeTrail from "./assets/evasion/trail.png";
+import smokeTrailThumb from "./assets/evasion/thumbnails/trail.webp";
+import smokeShaft from "./assets/evasion/shaft.png";
+import smokeShaftThumb from "./assets/evasion/thumbnails/shaft.webp";
+import smokeOutlet from "./assets/evasion/outlet.png";
+import smokeOutletThumb from "./assets/evasion/thumbnails/outlet.webp";
 import heldCompass from "./assets/mods/held-compass.png";
 import heldCompassThumb from "./assets/mods/held-compass-thumb.webp";
 
 export const screenshots = {
-  skyRayPair: {
-    image: skyRayPair,
-    thumbnail: skyRayPairThumb,
+  ...skyFaunaScreenshots,
+  smokeBombs: {
+    image: smokeBombs,
+    thumbnail: smokeBombsThumb,
     en: {
-      alt: "Sky ray and calf models from six angles and at three animation frames.",
-      caption: "Rendered sky ray and calf with their fins in motion.",
+      alt: "Magenta and cyan smoke clouds cover the shore beside a birch forest.",
+      caption: "Two dyed smoke bombs.",
     },
     ru: {
-      alt: "Модели ската и детёныша с шести ракурсов и в трёх кадрах анимации.",
-      caption: "Рендер ската и детёныша с кадрами движения плавников.",
+      alt: "Пурпурное и бирюзовое облака дыма закрывают берег у берёзового леса.",
+      caption: "Две окрашенные дымовые бомбы.",
     },
   },
-  cloudJellyLantern: {
-    image: cloudJellyLantern,
-    thumbnail: cloudJellyLanternThumb,
+  smokeSignal: {
+    image: smokeSignal,
+    thumbnail: smokeSignalThumb,
     en: {
-      alt: "A large lantern cloud jelly shown from several angles and in motion.",
-      caption: "Rendered large lantern cloud jelly.",
+      alt: "A red smoke signal hangs above a forested headland.",
+      caption: "Red smoke signal rocket.",
     },
     ru: {
-      alt: "Крупная облачная медуза-фонарь с нескольких ракурсов и в движении.",
-      caption: "Рендер крупной облачной медузы-фонаря.",
+      alt: "Красное облако сигнального дыма над лесом у моря.",
+      caption: "Красная сигнальная ракета.",
+    },
+  },
+  smokeAirship: {
+    image: smokeAirship,
+    thumbnail: smokeAirshipThumb,
+    en: {
+      alt: "A grey cloud spreads behind a wooden airship beside a floating cliff.",
+      caption: "An airship leaves a smoke trail.",
+    },
+    ru: {
+      alt: "За деревянным кораблём у отвесной скалы стелется серое облако.",
+      caption: "Дымовой след за воздушным кораблём.",
+    },
+  },
+  smokeFromAbove: {
+    image: smokeFromAbove,
+    thumbnail: smokeFromAboveThumb,
+    en: {
+      alt: "A long smoke trail marks the route of a ship past a floating island.",
+      caption: "View from above.",
+    },
+    ru: {
+      alt: "Длинный шлейф дыма отмечает путь корабля мимо парящего острова.",
+      caption: "Вид сверху.",
+    },
+  },
+  smokeInside: {
+    image: smokeInside,
+    thumbnail: smokeInsideThumb,
+    en: {
+      alt: "An outlet, pipes and nearby machinery under a lantern on the lower deck.",
+      caption: "Generator inside the hull.",
+    },
+    ru: {
+      alt: "Под фонарём на нижней палубе видны сопло, трубы и соседние механизмы.",
+      caption: "Генератор в корпусе корабля.",
+    },
+  },
+  smokeTrail: {
+    image: smokeTrail,
+    thumbnail: smokeTrailThumb,
+    en: {
+      alt: "Smoke spreads from the machinery at the edge of the deck and obscures a nearby island.",
+      caption: "A smoke screen off the deck.",
+    },
+    ru: {
+      alt: "Дым от механизмов у края палубы закрывает соседний остров.",
+      caption: "Дымовая завеса у борта.",
+    },
+  },
+  smokeShaft: {
+    image: smokeShaft,
+    thumbnail: smokeShaftThumb,
+    en: {
+      alt: "A horizontal shaft fits into the centre of the generator’s back panel.",
+      caption: "Rear shaft connection.",
+    },
+    ru: {
+      alt: "Горизонтальный вал входит в центр задней стенки генератора.",
+      caption: "Подключение вала сзади.",
+    },
+  },
+  smokeOutlet: {
+    image: smokeOutlet,
+    thumbnail: smokeOutletThumb,
+    en: {
+      alt: "A copper pipe connects to a side port beside the open nozzle.",
+      caption: "Outlet and side pipe.",
+    },
+    ru: {
+      alt: "Медная труба подключена сбоку рядом с открытым соплом.",
+      caption: "Сопло и боковая труба.",
     },
   },
   heldCompass: {

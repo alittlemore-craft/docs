@@ -15,7 +15,33 @@ Download the [Endurance JAR](https://github.com/alittlemore-craft/endurance/rele
 
 Endurance runs on its own. [Optional integrations](integrations/) cover Create chain conveyors, moving blocks in Sable, and Create Aeronautics equipment.
 
+## Ledges and rescue
+
+Open **Controls → Key Binds → A Little More: Endurance** to assign **Catch Ledge** and **Help Climb** to keys or mouse buttons. Reset them to follow Jump and Use. In the mod settings, **Ledge controls** offers **Hold**, **Press in midair** and **Both**. Hold requires a sustained reach. Press in midair requires a new press after leaving the ground.
+
+Both is the default. To catch an edge, hold Jump through takeoff or press it in midair, even after walking off a drop. A single tap at takeoff gives you an ordinary jump. At a fence one block tall, you vault straight over if there is room above the fence and a clear landing beyond it.
+
+You cannot catch a ledge at high speed. Fold your paraglider before reaching. If you are on a hook, keep reeling in at a clear edge.
+
+Hold the catch key to pull up or climb successive ledges. Release it to hang. Move sideways along an edge or around a corner. Tap Jump to leap where you look. Press Sneak to let go. The basic controls appear on the first five hangs. With Sable, you can board a moving ship. You can climb over a fence from a grip on its narrow base if there is a safe landing beyond it.
+
+You can climb onto a roof made of stairs if there is room for your feet and head. A blocked exit leaves you hanging. Move along the edge to find a clear landing.
+
+### Read the climb indicator
+
+The ring on the right fills twice. An amber hourglass marks preparation. When pulling up alone, you have half a second to release the catch key and stay hanging. A cyan up arrow then tracks the climb. The first half takes longer as you lift your weight. The second half and fence crossings keep their usual pace.
+
+### Help a teammate
+
+Hanging occupies both hands. Stand on solid footing above the climber, empty both hands, aim at the climber and hold **Help Climb**. A crouching helper can still reach over the edge. With Carry On, put down any cargo before catching a ledge or offering help.
+
+Wait for the offer before holding your own help key. If you are already holding it, release and press again. You can accept without looking up. Both players see the two stages on the right. From acceptance, only the helper spends stamina. Keep both keys held until the lift ends. Releasing either key interrupts it.
+
+An exhausted climber has about five seconds to accept. Accepting transfers the load immediately. Interrupting the rescue does not start a fresh five seconds.
+
 ## Grappling hooks
+
+With **Sky Fauna 0.1.0.alpha.6** and **Endurance 0.4.0** on both sides, hook a passing whale to swing or descend. The chain wraps around its moving body and fins. Bends use part of your reach until the chain straightens. Reel in at a clear edge to climb aboard. Under the belly or below an obstacle, the hook stays attached. Usual range, durability and stamina costs apply. The whale keeps its course and takes no damage.
 
 Use a hook to climb to a ledge, lower yourself, or swing across a gap. The head flies in an arc and can catch while falling. The chain wraps around solid edges as the head flies and as you swing. Each bend uses part of the available chain length.
 

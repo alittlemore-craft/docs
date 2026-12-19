@@ -24,7 +24,7 @@ The **Aeroscapes Reimagine — Island Atlas** resource pack gives the main menu 
 
 [Punchy](https://modrinth.com/mod/punchy-fpa) handles first-person hands, with different movements for mining, chopping, digging and using items. The initial profile disables authored camera motion, extra walking/sprinting/falling movements and decorative overlays/particles. Inspection starts unbound and can be assigned in **Options → Controls**; Punchy's settings are available through **F8**. Combat rules remain unchanged.
 
-[Held Models](../../../mods/held-models/) lets you choose which items appear in 3D in either hand. With Held Models `0.1.0.alpha.6` installed, these models work without Refined Tools. Aeroscapes also adds 3D hand models for AgriCraft gardening tools and Animal Husbandry care equipment. Inventory icons keep their original textures and item states, except for the redesigned greenhouse monitor. Its new icon stays visible even when hand models are off.
+[Held Models](../../../mods/held-models/) lets you choose which items appear in 3D in either hand. These models work without Refined Tools. Aeroscapes also adds 3D hand models for AgriCraft gardening tools and Animal Husbandry care equipment. Inventory icons keep their original textures and item states, except for the redesigned greenhouse monitor. Its new icon stays visible even when hand models are off.
 
 3D item models are enabled by default. To return to the original models, open **Mods → Aeroscapes Reimagine → Config → Client presentation**, turn off **3D held-item models** and save. Resources reload without restarting the game. Item states and hand animations remain active. Blocks and items with their own 3D rendering, such as the vanilla trident, retain their original volume.
 

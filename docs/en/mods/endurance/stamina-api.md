@@ -4,7 +4,7 @@ description: Read, spend and adjust Endurance stamina in NeoForge add-ons.
 status: available
 ---
 
-In Endurance 0.3.0, use `StaminaApi`, `StaminaActivityEvent`, `StaminaChangedEvent` and `StaminaReserve` from the `io.github.alittlemorecraft.endurance.movement` package on the logical server. For dependency setup and other extension points, see [Integrations](../integrations/).
+In Endurance 0.4.0, use `StaminaApi`, `StaminaActivityEvent`, `StaminaChangedEvent` and `StaminaReserve` from the `io.github.alittlemorecraft.endurance.movement` package on the logical server. For dependency setup and other extension points, see [Integrations](../integrations/).
 
 ## Read and spend stamina
 
@@ -30,17 +30,23 @@ Call `event.claim(double baseCost, int recoveryDelay)` while your activity is ru
 
 Use Minecraft player attribute modifiers so effects from multiple add-ons can work together. The Java constants below are on `StaminaReserve`.
 
-| Attribute ID                               | Java constant         | Effect                         |
-| ------------------------------------------ | --------------------- | ------------------------------ |
-| `endurance:max_stamina`                    | `MAX_STAMINA`         | Regular capacity, base 1000    |
-| `endurance:stamina_recovery`               | `RECOVERY`            | Recovery rate                  |
-| `endurance:stamina_efficiency`             | `EFFICIENCY`          | General efficiency             |
-| `endurance:stamina_cost_multiplier`        | `EXERTION_COST`       | Multiplier on calculated costs |
-| `endurance:running_stamina_efficiency`     | `RUNNING_EFFICIENCY`  | Sprinting efficiency           |
-| `endurance:swimming_stamina_efficiency`    | `SWIMMING_EFFICIENCY` | Swimming efficiency            |
-| `endurance:paragliding_stamina_efficiency` | `GLIDING_EFFICIENCY`  | Paragliding efficiency         |
+| Attribute ID                                 | Java constant         | Effect                                        |
+| -------------------------------------------- | --------------------- | --------------------------------------------- |
+| `endurance:max_stamina`                      | `MAX_STAMINA`         | Regular capacity, base 1000                   |
+| `endurance:stamina_recovery`                 | `RECOVERY`            | Recovery rate                                 |
+| `endurance:stamina_efficiency`               | `EFFICIENCY`          | General efficiency                            |
+| `endurance:stamina_cost_multiplier`          | `EXERTION_COST`       | Multiplier on calculated costs                |
+| `endurance:running_stamina_efficiency`       | `RUNNING_EFFICIENCY`  | Sprinting efficiency                          |
+| `endurance:swimming_stamina_efficiency`      | `SWIMMING_EFFICIENCY` | Swimming efficiency                           |
+| `endurance:paragliding_stamina_efficiency`   | `GLIDING_EFFICIENCY`  | Paragliding efficiency                        |
+| `endurance:hook_stamina_cost_multiplier`     | `HOOK_COST`           | Hanging from a load-bearing hook              |
+| `endurance:movement_stamina_cost_multiplier` | `MOVEMENT_COST`       | Sprinting, ground jumps, swimming and wading  |
+| `endurance:climb_stamina_cost_multiplier`    | `CLIMB_COST`          | Climbing, ledge actions and helping a climber |
+| `endurance:ground_jump_stamina_cost`         | `JUMP_COST`           | Base cost of a ground jump, 0 by default      |
 
-All attributes other than capacity start at 1. Capacity and the cost multiplier have a minimum of 0. Endurance adds the general and applicable activity-specific efficiency deviations from 1. A total bonus of `0.2` divides the base cost by `1.2`. A total of `-0.2` multiplies it by `1.2`. Endurance applies the cost multiplier last. The server reserve is authoritative for gameplay. Capacity is also synchronized to the client.
+Capacity starts at 1000 and the base jump cost at 0. Other attributes start at 1. Capacity, costs and cost multipliers have a minimum of 0. A paid jump replaces the sprint charge on takeoff.
+
+Endurance adds the general and applicable activity-specific efficiency deviations from 1. A total bonus of `0.2` divides the base cost by `1.2`. A total of `-0.2` multiplies it by `1.2`. Endurance then applies the general cost multiplier and the multiplier for the current activity. A general multiplier of 0.85 and a movement multiplier of 0.9 reduce sprint cost to 76.5%. The server reserve is authoritative for gameplay. Capacity is also synchronized to the client.
 
 For an amulet that reduces stamina costs by 20%, give its modifier an ID in your add-on's namespace. Call these methods from the server-side equip and unequip handlers.
 

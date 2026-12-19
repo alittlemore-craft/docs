@@ -75,7 +75,17 @@ To check your levels, open the inventory and click the **Skills** button with go
 
 Open **Character → Talents → Survival** to see your level, progress to the next point and current balance. Hanging from a grappling hook, taking damage, healing and restoring hunger all earn experience. Sprinting and jumping also give a little experience. Food gives practice for the hunger it actually restores. Every talent uses the same points and opens through the connections shown in the tree.
 
-Learn talents for a larger stamina reserve, faster recovery at rest or extra hearts. After Deep Reserve III, Steady Effort reduces stamina use by 15%. Health ranks cost more than stamina ranks. Your race limits how much health and stamina you can gain from talents. Equipment bonuses stack separately. Each Strength rank adds one base damage to melee hits, including unarmed hits. Other ranks shorten poison and reduce knockback.
+Learn talents for a larger stamina reserve, faster recovery at rest or extra hearts. Health ranks cost more than stamina ranks. Your race limits how much health and stamina you can gain from talents. Equipment bonuses stack separately. Each Strength rank adds one base damage to melee hits, including unarmed hits. Other ranks shorten poison and reduce knockback.
+
+**Trailwise**, the three ranks of **Deep Reserve** and **Steady Effort** cost 14 points together. Steady Effort reduces all stamina costs by 15% and unlocks three independent talents. Each costs 3 points and reduces its own activity’s remaining cost by 10%. Together with Steady Effort, that saves 23.5%.
+
+| Talent     | When you save stamina                                                                                          |
+| ---------- | -------------------------------------------------------------------------------------------------------------- |
+| Firm Grip  | Hanging from a load-bearing grappling hook. The discount stacks with a soft grip.                              |
+| Light Step | Sprinting, jumping from the ground and swimming at either pace.                                                |
+| Climber    | Hanging from a ledge, moving along it, pulling up, crossing barriers, climbing ladders and lifting a teammate. |
+
+An ordinary ground jump costs 5 stamina before discounts. At a running takeoff, the jump replaces that tick’s sprint cost. Gliding gets the general discount only. Survival practice awards nine extra points across levels 26 to 50, bringing the total to 64 at level 50.
 
 ## Prepared abilities
 

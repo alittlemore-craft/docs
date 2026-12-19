@@ -178,6 +178,7 @@ export default defineConfig({
               translations: { ru: "Руководство игрока" },
             },
             { slug: "mods/smoke-screens/integrations" },
+            { slug: "mods/smoke-screens/gallery" },
           ],
         },
         {
@@ -190,6 +191,7 @@ export default defineConfig({
               translations: { ru: "Руководство игрока" },
             },
             { slug: "mods/sky-fauna/integrations" },
+            { slug: "mods/sky-fauna/gallery" },
           ],
         },
         {

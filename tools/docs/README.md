@@ -63,11 +63,16 @@ Its editable source, font provenance and manual rendering commands live in
 [`src/assets/branding/README.md`](src/assets/branding/README.md). Prebuilt WebP files
 are served directly, so the website build needs no fonts or image-rendering CLI.
 The gallery and subject pages share `src/components/Screenshot.astro`;
-`src/screenshots.ts` owns their paired alternative text and captions. The component
-serves 640/1920-pixel asset URLs with `srcset` and ordinary links to larger images,
-without runtime JavaScript or another image transformation. Source hashes, owner
-authorization and CLI conversion settings live in
-[`src/assets/screenshots/README.md`](src/assets/screenshots/README.md).
+`src/screenshots.ts` collects paired alternative text and captions, including
+[`src/sky-fauna-screenshots.ts`](src/sky-fauna-screenshots.ts). The component
+serves a thumbnail and a full-size image with `srcset` and links to the full image.
+For pack screenshots, see the [source hashes and conversion settings](src/assets/screenshots/README.md).
+
+The Sky Fauna and Evasion galleries use the project's in-game captures in
+`src/assets/sky-fauna/` and `src/assets/evasion/`. The full-size JPEG and PNG
+files are the originals. To regenerate a preview with ImageMagick, run
+`magick INPUT -colorspace sRGB -resize 640x -strip -quality 78 -define webp:method=6 thumbnails/NAME.webp`
+in the corresponding directory. Keep the input basename.
 Add screenshots beside the subject they explain; establish reuse permission,
 retain required attribution, and provide alternative text and captions in both
 languages. Label illustrations separately from pack screenshots.

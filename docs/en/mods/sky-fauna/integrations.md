@@ -4,6 +4,23 @@ description: Add habitat rules or use the existing encounter placer.
 status: available
 ---
 
+## Optional integrations
+
+Install the mods and their dependencies on the client and server, then restart both. Sky Fauna detects habitat mods automatically. Compare the forms in the [gallery](../gallery/).
+
+| Mod                                 | What it adds                                                                                           |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| Nature’s Spirit                     | Chalk, Wisteria and Redwood whales in the matching biomes.                                             |
+| BetterEnd                           | Aurora Ridge, Mushroom Shelf, Ice Star, Umbrella Tree and Amber whales.                                |
+| BetterNether                        | Anchor Tree whales in the Upside Down Forest and Bone Reef whales above the reef.                      |
+| [Endurance](../../endurance/) 0.4.0 | Hook a whale, swing around its flank and reel in to board at a clear edge.                             |
+| Sable 2.0.6                         | Enclosed cabins protect against jellies. Fresh skeletons settle in midair. Ancient fossils stay fixed. |
+| Nutritional Balance                 | Raw and cooked whale meat and ray fillets supply protein.                                              |
+
+Sky Fauna registers five whale habitats with BetterEnd. Installing or updating it may change biome distribution in new End chunks. Existing chunks keep their terrain. Removing a habitat mod temporarily changes affected whales to the stone form until you restore it.
+
+In Aeroscapes Reimagine, Exposure tracks whale photographs. Blubber works in Create Food fried pita and Supplementaries soap. Milling or crushing whale bones produces dust for Create Aeronautics levitite.
+
 ## Entities and encounters
 
 `Whales.SKY_WHALE` registers `sky_fauna:sky_whale`. Override whale encounter rules with `Whales.useEnvironment(...)` during mod construction.

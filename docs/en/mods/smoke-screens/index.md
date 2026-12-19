@@ -6,6 +6,8 @@ status: available
 
 Use smoke to cover a retreat or cross an opening. A hostile mob can keep moving toward the last place it saw you, so change direction while you have cover.
 
+[Gallery of smoke generators on an airship](gallery/)
+
 ![A hostile mob can see the player until a cloud crosses the sight line.](../../../media/mods/smoke-sight-line.svg)
 
 ## Craft and deploy smoke

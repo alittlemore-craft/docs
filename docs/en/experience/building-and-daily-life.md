@@ -75,7 +75,9 @@ Put a filled water cauldron outside for local birds. Set a barrel sideways on a 
 
 [Exposure](https://modrinth.com/mod/exposure) adds film photography for recording journeys and decorating a home. Load film into a camera, take photographs through its viewfinder, then develop the film and print photographs at a lightroom. The resulting photographs can be displayed in the world.
 
-The **Sky Photo Journal** advancement tab opens with your first camera and records photographs of encounters in the sky: each of the fifteen sky whale forms, merchant and pillager airships and balloons, and a sky village. A shot counts when it is taken with the subject in frame; each entry gives a little experience, and completing every whale gives more. Preview whales from the viewing commands do not count.
+The **Sky Photo Journal** advancement tab opens with your first camera. It records photographs of [26 whale forms](../../mods/sky-fauna/gallery/), merchant and pillager airships and balloons, and a sky village. Preview whales do not count.
+
+For a pod reply, frame the leader and a second whale while it answers. For an escort, include the whale and the hull of the ship it follows. Each new whale entry gives 20 XP. Only the original thirteen forms are needed for the 200 XP challenge.
 
 [Immersive Melodies](https://modrinth.com/mod/immersive-melodies) adds musical instruments with a choice of melodies and manual playing. They provide a household or camp activity alongside the existing background ambience. By default, playing an instrument interrupts the game's background music.
 

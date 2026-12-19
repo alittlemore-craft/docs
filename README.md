@@ -6,6 +6,9 @@ This Astro/Starlight site publishes the English and Russian guides for
 alittlemore.craft mods and modpacks.
 
 - **A Little More: Endurance.** [English](docs/en/mods/endurance/) · [Русский](docs/ru/mods/endurance/)
+- **A Little More: Evasion.** [English](docs/en/mods/smoke-screens/) · [Русский](docs/ru/mods/smoke-screens/)
+- **A Little More: Held Models.** [English](docs/en/mods/held-models/) · [Русский](docs/ru/mods/held-models/)
+- **A Little More: Sky Fauna.** [English](docs/en/mods/sky-fauna/) · [Русский](docs/ru/mods/sky-fauna/)
 - **Aeroscapes Reimagine.** [English](docs/en/) · [Русский](docs/ru/)
 
 The localized [English](docs/en/projects.mdx) and [Russian](docs/ru/projects.mdx)
@@ -20,7 +23,7 @@ The Endurance guides and examples retain the project's
 The first Aeroscapes import comes from
 [Aeroscapes Reimagine 1.4.0](https://github.com/ALittleMoron/aeroscapes-reimagine/tree/8767f235f09f5259210ee8dfe8a054b24269593a/docs).
 The mod reference uses [the artifact metadata snapshot](metadata/artifacts.json)
-from Aeroscapes Reimagine 1.4.8. Refresh the snapshot from the matching pack revision
+from Aeroscapes Reimagine 1.5.0. Refresh the snapshot from the matching pack revision
 when changing the version covered by the reference.
 
 Use the Node and npm versions pinned in `tools/docs/.node-version` and

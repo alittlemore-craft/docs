@@ -74,6 +74,28 @@ flowchart TB
 
 A garden can start the first engines before you find oil. The [fuel guide](../engineering/fuel/) covers presses, fermentation and refining; [cooking and farming](../building-and-daily-life/food/) covers crop breeding, livestock, food groups and drinking water.
 
+## Flight and wildlife photography
+
+```mermaid
+flowchart TB
+  survival["Survival talents"]
+  endurance["Endurance"]
+  ships["Sable ships"]
+  whales["Sky Fauna whales"]
+  journal["Exposure photo journal"]
+
+  survival -->|"lower hook, movement and climbing costs"| endurance
+  endurance -->|"grab the rail and climb aboard"| ships
+  endurance -->|"hook onto a swimming whale"| whales
+  ships -->|"a whale may follow a moving ship"| whales
+  whales -->|"whale forms"| journal
+  whales -->|"pod replies and escorts"| journal
+```
+
+You can photograph [all 26 whale forms](../../mods/sky-fauna/gallery/) without a ship. To reach a whale, hook its flank and reel in at a clear edge. On the way back you can grab a moving ship’s rail and pull yourself aboard. [Survival talents](../character-and-combat/#survival-practice) reduce the stamina cost of each part of the crossing.
+
+Behavior shots count separately from the whale collection. To capture a reply, frame the pod leader and the answering whale together. For an escort, include both the whale and the ship it follows.
+
 ## Planned connections
 
 The dashed arrows describe the intended direction, not a release schedule. Magic and engineering are meant to support each other, so a player studying both learns each more comfortably. Drinks from the kitchen are meant to quench thirst. Bred plants and discoveries during exploration are also meant to help in other systems; their arrows will appear on this map once concrete connections are chosen.

@@ -4,13 +4,11 @@ description: What's planned for Endurance and how to follow each release.
 status: planned
 ---
 
-Today you can reach an island with a grappling hook and glide back down. Future updates will let you prepare a route for the return climb, leave a rope for friends and help someone who runs out of stamina halfway up.
+[Endurance 0.4.0](https://github.com/alittlemore-craft/endurance/milestone/4) includes [ledge grabs and assisted climbs](../#ledges-and-rescue). Rope routes and rope rescues are planned for later versions.
 
-These are planned Endurance versions. Select a version number to see its tasks and how many are complete. Check [published releases](https://github.com/alittlemore-craft/endurance/releases) for what you can install today.
+Select a version to see its tasks. Check [published releases](https://github.com/alittlemore-craft/endurance/releases) for available downloads.
 
-## Ledges and climbing
-
-**[0.4.0](https://github.com/alittlemore-craft/endurance/milestone/4) · Ledge grabs.** You'll be able to catch a ledge, move around a corner and pull yourself up. A teammate above you can lend a hand. With Sable installed, you'll also be able to climb aboard a moving ship.
+## Rope routes and climbing
 
 **[0.5.0](https://github.com/alittlemore-craft/endurance/milestone/5) · Rope routes.** You'll be able to wrap a rope around a tree or post, secure it to an anchor and throw the loose end over a cliff. The line will sag and sway. You'll be able to pin a section to the cliff or run the rope through a guide ring. After climbing, pull the rope up and cut it free at the anchor to recover its full length.
 
